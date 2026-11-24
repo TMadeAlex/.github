@@ -102,7 +102,8 @@ Co-Authored-By: Alfred · ClaudeCodeCLI · Anthropic [<model>]
 - **Only his own public words about TMade Alex,** with their source; a risk note beside any figure; strategies named,
   never written up. Nobody's private messages, nothing from inside his Discord, no other people's names, nobody's
   personal, family, health, legal or money matters.
-- **No image of his on `main`.** His art and photographs link to his own pages until he says yes.
+- **No image of his is copied here.** The site shows his photographs from his own photography site; his art links to
+  his own pages until he says yes.
 - **No secrets, ever.** Never paste a password or a key into a chat or a file. The secret scan stops one that slips
   through ([The secret scan](https://github.com/drasticstatic/my-template/blob/main/walkthroughs/SECRET-SCAN.md)).
 - Asking for a change to any of these pages is still one message to Christopher (SOP-OPS-001). Nothing here is needed for that.

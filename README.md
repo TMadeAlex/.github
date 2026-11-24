@@ -38,7 +38,7 @@
 | <img src="assets/icons/tags.svg" width="16" height="16" alt=""> | [`TRADEMARKS.md`](TRADEMARKS.md), [`LICENSE`](LICENSE), [`LICENSE-CONTENT`](LICENSE-CONTENT) | code is MIT; written content is CC BY-SA 4.0; TMade, TRADERMADE and TMade Alex are his |
 
 No picture of Alex's is copied into this repository. The banners are drawn in TRADERMADE's colours, sampled from his
-art; for his art and his photographs, the pages link to his own.
+art; his art is linked on his own pages, and the site shows his photographs from his own photography site.
 
 ## <img src="assets/icons/git-pull-request.svg" width="24" height="24" alt=""> Suggest a change
 

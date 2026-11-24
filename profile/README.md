@@ -10,8 +10,7 @@
 </p>
 
 > [!NOTE]
-> **A gift from his community.** Christopher W ([@drasticstatic](https://github.com/drasticstatic)), a member of
-> TMade Alex's community, set this home up for Alex as a gift. Alex decides what stays, what changes and what goes.
+> **A gift from his community.** A member of TMade Alex's community set this home up for Alex as a gift. Alex decides what stays, what changes and what goes.
 > Nothing here speaks for him: every line about him below is quoted from his own public pages, with where and when it
 > was read.
 
@@ -52,7 +51,7 @@ community are where to find them.
 ## <img src="https://raw.githubusercontent.com/TMadeAlex/.github/main/profile/assets/icons/tags.svg" width="24" height="24" alt=""> A few more lines from his pages
 
 - **Payouts.** His X and Instagram bios say "$185k in payouts" <sub>([X](https://x.com/tmadealex) and [Instagram](https://www.instagram.com/tmadealex/), read 2026-11-23)</sub>.
-- **His code.** His stream descriptions say "Prop firm deals: use code TMADE" <sub>([for example, Nov 22](https://www.youtube.com/watch?v=bvDY9IMxgmY), read 2026-11-23)</sub>. Christopher gains nothing from it.
+- **His code.** His stream descriptions say "Prop firm deals: use code TMADE" <sub>([for example, Nov 22](https://www.youtube.com/watch?v=bvDY9IMxgmY), read 2026-11-23)</sub>. The person who set this home up gains nothing from it.
 - <img src="https://raw.githubusercontent.com/TMadeAlex/.github/main/profile/assets/icons/shield-alert.svg" width="16" height="16" alt=""> **The risk, in his words:** "This stream is for educational and entertainment purposes only and is not financial advice. Trading futures involves substantial risk of loss and is not suitable for every investor. Past performance does not guarantee future results." <sub>(his stream descriptions, read 2026-11-23)</sub> And in ours: nothing on this page is advice, and one trader's payouts say nothing about what anyone else will make or lose.
 
 ## <img src="https://raw.githubusercontent.com/TMadeAlex/.github/main/profile/assets/icons/gift.svg" width="24" height="24" alt=""> The gift, and what it holds
@@ -81,7 +80,7 @@ were gone, one word is enough.
 | | |
 | --- | --- |
 | <img src="https://raw.githubusercontent.com/TMadeAlex/.github/main/profile/assets/icons/heart.svg" width="16" height="16" alt=""> **TMade Alex** | this home is his, with an owner's seat. What is said here in his name is his alone to decide |
-| <img src="https://raw.githubusercontent.com/TMadeAlex/.github/main/profile/assets/icons/flask-conical.svg" width="16" height="16" alt=""> **Christopher W** ([@drasticstatic](https://github.com/drasticstatic)) | a member of TRADERMADE. He set this home up as a gift and keeps it, with his helpers Alfred ([Claude Code](https://drasticstatic.github.io/anthropas-argus-alfred-public-preview/)) and [Littlebird](https://drasticstatic.github.io/littlebird-ambassador-public-preview/). He is one of Littlebird's ambassadors, which is why it is named here. He is the second owner: a spare key, so the place never depends on one person |
+| <img src="https://raw.githubusercontent.com/TMadeAlex/.github/main/profile/assets/icons/flask-conical.svg" width="16" height="16" alt=""> **A member of TRADERMADE** | set this home up as a gift and keeps it, with two AI helpers, Claude Code and Littlebird (the member is one of Littlebird's ambassadors, which is why it is named here). The second owner: a spare key, so the place never depends on one person |
 
 ## <img src="https://raw.githubusercontent.com/TMadeAlex/.github/main/profile/assets/icons/building-2.svg" width="24" height="24" alt=""> Repositories
 
@@ -111,4 +110,4 @@ public; their contents are not.
 
 ---
 
-<p align="center"><sub>Set up by Christopher W, a member of TRADERMADE, as a gift. Every quotation on this page was read on 2026-11-23 on the page it links to. TRADERMADE here always means TMade Alex's community on Whop. TMade Alex is welcome to reshape this space at any time. Icons: Lucide (ISC).</sub></p>
+<p align="center"><sub>Set up by a member of TRADERMADE, as a gift. Every quotation on this page was read on 2026-11-23 on the page it links to. TRADERMADE here always means TMade Alex's community on Whop. TMade Alex is welcome to reshape this space at any time. Icons: Lucide (ISC).</sub></p>

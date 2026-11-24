@@ -67,9 +67,40 @@ them holds a picture of yours, and none of them speaks for you.
 | <img src="profile/assets/icons/landmark.svg" width="16" height="16" alt=""> | 9 · [`legal`](https://github.com/TMadeAlex/legal) | **Private.** A place for paperwork, if you ever want one: nothing in it yet, and nothing in it is advice |
 | <img src="profile/assets/icons/key-round.svg" width="16" height="16" alt=""> | A second owner | a spare key, held by Christopher, so the place never depends on one person, you included |
 
-**Your art and your photographs.** None of them is published here. A copy of your TRADERMADE art and a small first
-selection of your personal photographs, each credited and linked back, wait on a side branch on Christopher's
-computer. It goes up only if you say yes.
+**Your art and your photographs.** No copy of either is published here. The site's photography page shows nine of your
+personal photographs **from your own photography site**, each credited and linked back: nothing is copied onto GitHub,
+and anything you take down there goes from here too. A copy of your TRADERMADE art waits on a side branch on
+Christopher's computer, and goes up only if you say yes.
+
+## <img src="profile/assets/icons/eye.svg" width="24" height="24" alt=""> What the world can see, and what it can't
+
+Said plainly, because it matters before anything else does. Some of this home is public and some is private, and
+"hidden from search engines" covers only part of the public side.
+
+| | What | Who can see it | Can a search engine list it? |
+|---|---|---|---|
+| <img src="profile/assets/icons/globe.svg" width="16" height="16" alt=""> | Your site, [tmadealex.github.io](https://tmadealex.github.io/) | anyone with the link | **It is asked not to.** Every page carries a `noindex` tag, which the big search engines respect. It stays until you say otherwise: one line, `indexable` in `src/data/site.ts` |
+| <img src="profile/assets/icons/building-2.svg" width="16" height="16" alt=""> | This home's front page, [github.com/TMadeAlex](https://github.com/TMadeAlex) | anyone | **Yes.** It is an ordinary GitHub page, and its name is your handle, so a search for TMadeAlex can turn it up |
+| <img src="profile/assets/icons/file-text.svg" width="16" height="16" alt=""> | The five public folders, including the site's own | anyone | **Yes.** That includes every word the site shows: it is written in the site folder's `src/data/`, where anyone can read it |
+| <img src="profile/assets/icons/lock.svg" width="16" height="16" alt=""> | The four private folders: reading room, procedures, proposals, legal | owners, and whoever you add | **No.** Anyone else sees a "404" page |
+| <img src="profile/assets/icons/camera.svg" width="16" height="16" alt=""> | Your photographs, on the site's photography page | anyone who opens it | They are shown **from your own photography site**, not copied onto GitHub. Take one down there and it goes from here too |
+
+**What was done with care, before you saw any of it:**
+
+- Every line about you is quoted from your own public pages, with where and when it was read. Nothing is guessed, rounded
+  up or promised, and your own risk disclaimer sits beside your figures.
+- Every page says it was set up as a gift by a member of your community, and that you decide what stays.
+- No cookies, no forms, no tracking, no email address, nothing for sale. The Support button only points to your own
+  pages, and its crypto part stays empty until you add an address yourself.
+- Nothing of yours is copied in: your photographs show from your own site, and your TRADERMADE art waits, unpublished,
+  on Christopher's computer for your word.
+- Nothing came from your Discord, your direct messages or anything private.
+
+**What no one can promise:** GitHub keeps history. Deleting a public file takes it off the page, but an earlier version
+can still be found by someone who looks for it. That is why nothing of yours was copied in.
+
+**If you'd rather it were quiet:** say so, in any words, and the same day the public folders go private (which takes
+the site offline with them) or the whole home comes down. Nothing is asked of you either way.
 
 ## <img src="profile/assets/icons/map.svg" width="24" height="24" alt=""> What to expect
 
