@@ -15,6 +15,6 @@ in this home's, the answer is no; please report it the same way.
 
 ## What these repositories never hold
 
-No payments, no trading accounts, no personal details, no private messages, no keys or wallets. Nothing here takes
-custody of anything, sells anything or mints anything. Public rooms carry only pages an owner listed, after a tripwire
+No payments, no trading accounts, no personal details, no private messages, no keys or wallets. Nothing here holds
+anyone's money, sells anything or mints anything. Public rooms carry only pages an owner listed, after a tripwire
 that reads every file (SOP-OPS-003).
