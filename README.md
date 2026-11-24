@@ -16,8 +16,7 @@
 
 </div>
 
-> **A gift.** Christopher W ([@drasticstatic](https://github.com/drasticstatic)), a member of TMade Alex's community,
-> set this home up for Alex as a gift. Alex decides what stays.
+> **A gift.** A member of TMade Alex's community set this home up for Alex as a gift. Alex decides what stays.
 
 ## <img src="assets/icons/compass.svg" width="24" height="24" alt=""> TL;DR
 
