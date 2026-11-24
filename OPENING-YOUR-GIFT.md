@@ -146,7 +146,7 @@ keeps this home's own copy.
 What gets built on this, if anything, is yours to say. A few ideas are already written down, for the curious, and only
 for the curious:
 
-- <img src="profile/assets/icons/bot.svg" width="16" height="16" alt=""> **A helper for the TMade Discord** is one of the [proposals](https://github.com/TMadeAlex/proposals) waiting for you: the kind that answers "when is the next stream?" and points newcomers to the rules and the free streams. It would sit beside whatever you already use, and it would never give trading advice.
+- <img src="profile/assets/icons/bot.svg" width="16" height="16" alt=""> **A helper for the TMade Discord** is one of the [proposals](https://github.com/TMadeAlex/proposals) waiting for you: the kind that answers "when is the next stream?" and "how do I join?" with the words already on your own public pages, and links to them. It would sit beside whatever you already use, and it would never give trading advice.
 - <img src="profile/assets/icons/square-kanban.svg" width="16" height="16" alt=""> **A task board in Linear**, if you ever want help to carry this on: a workspace is kept at [linear.app/tmadealex](https://linear.app/tmadealex), and a proposal says how it could work. Nothing on it waits for you.
 - <img src="profile/assets/icons/book-marked.svg" width="16" height="16" alt=""> **Two plain pages on the words of web3** sit in [the reading room](https://github.com/TMadeAlex/reading-room). They say what the words mean. They explain; they don't advise.
 - <img src="profile/assets/icons/compass.svg" width="16" height="16" alt=""> **A tour of what other homes built this way hold:** [*What a home can hold*](https://github.com/drasticstatic/my-template/blob/main/walkthroughs/WHAT-A-HOME-CAN-HOLD.md).
