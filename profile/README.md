@@ -94,7 +94,9 @@ were gone, one word is enough.
 | [changelog-astro-public](https://github.com/TMadeAlex/changelog-astro-public) | the AstroLog's built pages: every change to this home, in plain words, served at [tmadealex.github.io/changelog-astro-public](https://tmadealex.github.io/changelog-astro-public/) (copied in by a machine, never edited by hand) |
 
 Private, for the owners: `reading-room`, `ops-standard-operating-procedures`, `proposals`, `legal`, and
-`changelog-astro`, where the AstroLog's entries are written. Their names are public; their contents are not.
+`changelog-astro`, where the AstroLog's entries are written. Private, for members: `.github-private`, the page
+members see here when they are signed in, and a welcome for each member's AI helper. Their names are public; their
+contents are not.
 
 ## <img src="https://raw.githubusercontent.com/TMadeAlex/.github/main/profile/assets/icons/shield-check.svg" width="24" height="24" alt=""> Community health
 
