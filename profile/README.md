@@ -91,9 +91,10 @@ were gone, one word is enough.
 | [brand-assets](https://github.com/TMadeAlex/brand-assets) | guidelines for the TRADERMADE wordmark, colours and type, drafted from his art. The art itself stays on his own pages until he says yes |
 | [reading-room-public](https://github.com/TMadeAlex/reading-room-public) | the reading room's public front page, and only the pages listed for visitors (copied in by a sync, never edited by hand) |
 | [ops-standard-operating-procedures-public](https://github.com/TMadeAlex/ops-standard-operating-procedures-public) | the procedures listed for visitors (copied in by a sync, never edited by hand) |
+| [changelog-astro-public](https://github.com/TMadeAlex/changelog-astro-public) | the AstroLog's built pages: every change to this home, in plain words, served at [tmadealex.github.io/changelog-astro-public](https://tmadealex.github.io/changelog-astro-public/) (copied in by a machine, never edited by hand) |
 
-Private, for the owners: `reading-room`, `ops-standard-operating-procedures`, `proposals`, `legal`. Their names are
-public; their contents are not.
+Private, for the owners: `reading-room`, `ops-standard-operating-procedures`, `proposals`, `legal`, and
+`changelog-astro`, where the AstroLog's entries are written. Their names are public; their contents are not.
 
 ## <img src="https://raw.githubusercontent.com/TMadeAlex/.github/main/profile/assets/icons/shield-check.svg" width="24" height="24" alt=""> Community health
 

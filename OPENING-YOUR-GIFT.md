@@ -50,7 +50,7 @@ You don't need to know how to program to own one, or to read what's in it.
 
 ## <img src="profile/assets/icons/gift.svg" width="24" height="24" alt=""> What you have been given
 
-A home, set up by Christopher and his helpers, with the name TMadeAlex on the door. Inside are nine folders. None of
+A home, set up by Christopher and his helpers, with the name TMadeAlex on the door. Inside are eleven folders. None of
 them holds a picture of yours, and none of them speaks for you.
 
 | | What | In plain words |
@@ -65,6 +65,8 @@ them holds a picture of yours, and none of them speaks for you.
 | <img src="profile/assets/icons/file-check.svg" width="16" height="16" alt=""> | 7 · [`ops-standard-operating-procedures-public`](https://github.com/TMadeAlex/ops-standard-operating-procedures-public) | **Public.** The few of those steps that visitors may read |
 | <img src="profile/assets/icons/sprout.svg" width="16" height="16" alt=""> | 8 · [`proposals`](https://github.com/TMadeAlex/proposals) | **Private.** Ideas offered, never asked. "Not now" is a complete answer, and so is silence |
 | <img src="profile/assets/icons/landmark.svg" width="16" height="16" alt=""> | 9 · [`legal`](https://github.com/TMadeAlex/legal) | **Private.** A place for paperwork, if you ever want one: nothing in it yet, and nothing in it is advice |
+| <img src="profile/assets/icons/history.svg" width="16" height="16" alt=""> | 10 · [`changelog-astro`](https://github.com/TMadeAlex/changelog-astro) | **Private.** Where each change that goes live in your home is written down, in plain words, for the AstroLog |
+| <img src="profile/assets/icons/globe.svg" width="16" height="16" alt=""> | 11 · [`changelog-astro-public`](https://github.com/TMadeAlex/changelog-astro-public) | **Public.** The AstroLog: those entries as pages anyone can read, at [tmadealex.github.io/changelog-astro-public](https://tmadealex.github.io/changelog-astro-public/). Search engines are asked not to list it |
 | <img src="profile/assets/icons/key-round.svg" width="16" height="16" alt=""> | A second owner | a spare key, held by Christopher, so the place never depends on one person, you included |
 
 **Your art and your photographs.** No copy of either is published here. The site's photography page shows nine of your
@@ -81,8 +83,8 @@ Said plainly, because it matters before anything else does. Some of this home is
 |---|---|---|---|
 | <img src="profile/assets/icons/globe.svg" width="16" height="16" alt=""> | Your site, [tmadealex.github.io](https://tmadealex.github.io/) | anyone with the link | **It is asked not to.** Every page carries a `noindex` tag, which the big search engines respect. It stays until you say otherwise: one line, `indexable` in `src/data/site.ts` |
 | <img src="profile/assets/icons/building-2.svg" width="16" height="16" alt=""> | This home's front page, [github.com/TMadeAlex](https://github.com/TMadeAlex) | anyone | **Yes.** It is an ordinary GitHub page, and its name is your handle, so a search for TMadeAlex can turn it up |
-| <img src="profile/assets/icons/file-text.svg" width="16" height="16" alt=""> | The five public folders, including the site's own | anyone | **Yes.** That includes every word the site shows: it is written in the site folder's `src/data/`, where anyone can read it |
-| <img src="profile/assets/icons/lock.svg" width="16" height="16" alt=""> | The four private folders: reading room, procedures, proposals, legal | owners, and whoever you add | **No.** Anyone else sees a "404" page |
+| <img src="profile/assets/icons/file-text.svg" width="16" height="16" alt=""> | The six public folders, including the site's own | anyone | **Yes.** That includes every word the site shows: it is written in the site folder's `src/data/`, where anyone can read it |
+| <img src="profile/assets/icons/lock.svg" width="16" height="16" alt=""> | The five private folders: reading room, procedures, proposals, legal, the AstroLog's workshop | owners, and whoever you add | **No.** Anyone else sees a "404" page |
 | <img src="profile/assets/icons/camera.svg" width="16" height="16" alt=""> | Your photographs, on the site's photography page | anyone who opens it | They are shown **from your own photography site**, not copied onto GitHub. Take one down there and it goes from here too |
 
 **What was done with care, before you saw any of it:**
