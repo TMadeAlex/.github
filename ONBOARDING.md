@@ -55,7 +55,8 @@ An invitation lapses after a week. A lapsed one is simply sent again: one messag
 | `tmadealex.github.io`: a first draft of a site about TMade Alex, hidden from search engines | `proposals`: ideas offered, never asked |
 | `brand-assets`: guidelines for the TRADERMADE wordmark and colours, and who may use them | `ops-standard-operating-procedures`: every procedure |
 | `reading-room-public`: the [visitors' front page](https://tmadealex.github.io/reading-room-public/) | `legal`: a place for paperwork, for the owner and counsel only |
-| `ops-standard-operating-procedures-public`: the procedures listed for visitors | |
+| `ops-standard-operating-procedures-public`: the procedures listed for visitors | `changelog-astro`: where each change that goes live is written down, for the AstroLog |
+| `changelog-astro-public`: [the AstroLog](https://tmadealex.github.io/changelog-astro-public/), as built pages | `.github-private`, for members: the page members see on GitHub when they are signed in, and a welcome for each member's AI helper |
 
 The organisation's base permission is **none**: a private repository is read only by owners and the teams given it.
 Names of repositories may be public; their contents are not.
