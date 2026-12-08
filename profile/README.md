@@ -1,5 +1,5 @@
 <p align="center">
-  <img alt="TMade Alex on GitHub: twelve small stars arrive one by one and join into a single constellation, in TRADERMADE's cyan on a dark teal ground. Futures trader, live streamer and host of TMade. Fashion photographer." src="https://raw.githubusercontent.com/TMadeAlex/.github/main/profile/assets/banner.svg" width="100%">
+  <img alt="TMade Alex on GitHub: a photographer's contact sheet in TRADERMADE's cyan on a dark teal ground, twelve frames exposed one by one with a few drawn candles in each, and a grease-pencil ring round the last. Futures trader, live streamer and host of TMade. Fashion photographer." src="https://raw.githubusercontent.com/TMadeAlex/.github/main/profile/assets/banner.svg" width="100%">
 </p>
 
 <p align="center">
