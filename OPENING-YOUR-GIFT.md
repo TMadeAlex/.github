@@ -23,7 +23,7 @@
 1. <img src="profile/assets/icons/gift.svg" width="16" height="16" alt=""> **A home is being kept for you on the internet, with the name TMadeAlex on its door.** It lives on a site called GitHub. It holds a first draft of a site about you, quoted from your own public pages, and shelves kept ready for whatever you want next.
 2. <img src="profile/assets/icons/hand-heart.svg" width="16" height="16" alt=""> **You owe nothing and you don't have to learn anything.** If this sits untouched for a year, it waits.
 3. <img src="profile/assets/icons/message-square.svg" width="16" height="16" alt=""> **Nothing is said in your name without you.** Every line about you is copied from your own pages, with where and when it was read. Anything you'd word differently, or want gone, goes.
-4. <img src="profile/assets/icons/footprints.svg" width="16" height="16" alt=""> **Stepping inside takes about ten minutes, if you ever want to:** accept the invitation from GitHub, make an account with a password only you type, and join.
+4. <img src="profile/assets/icons/footprints.svg" width="16" height="16" alt=""> **Stepping inside takes about ten minutes, if you ever want to:** accept the invitation from GitHub, make an account with a password only you type, tick two boxes that keep your email address private, and join.
 5. <img src="profile/assets/icons/lock.svg" width="16" height="16" alt=""> **Your password is only yours.** Nobody who is really helping you will ever ask for it, or for a code sent to your phone. Not Christopher, not any helper.
 
 ## <img src="profile/assets/icons/book-open.svg" width="24" height="24" alt=""> What GitHub is, in plain words
@@ -108,7 +108,7 @@ the site offline with them) or the whole home comes down. Nothing is asked of yo
 ## <img src="profile/assets/icons/map.svg" width="24" height="24" alt=""> What to expect
 
 **What will happen**
-- <img src="profile/assets/icons/mail.svg" width="16" height="16" alt=""> An invitation from GitHub to join `TMadeAlex`, as an owner. It can wait as long as you like.
+- <img src="profile/assets/icons/mail.svg" width="16" height="16" alt=""> An invitation from GitHub to join `TMadeAlex`, as an owner. Its link works for seven days. There is no hurry: Christopher sends it the day you would like to step inside, and a fresh one any time you ask.
 - <img src="profile/assets/icons/bell.svg" width="16" height="16" alt=""> Some more emails, when things change. You can turn these down in GitHub's settings, or ignore them.
 - <img src="profile/assets/icons/bot.svg" width="16" height="16" alt=""> You may see AI helpers named in the history, like Alfred and Littlebird. They do the typing; a person says yes to what they prepare.
 
@@ -134,7 +134,8 @@ The invitation can reach you in either of two ways, and both work the same:
 flowchart LR
   A["Read this page"] --> B["Open the invitation<br/>from GitHub"]
   B --> C["Make an account<br/>(a password only you type)"]
-  C --> D["Join"]
+  C --> P["Keep your email private<br/>(two boxes in Settings)"]
+  P --> D["Join"]
   D --> E["Stop. That's all."]
   E -. "another day" .-> F["The first hour<br/>(SOP-COM-001)"]
 ```
@@ -143,15 +144,16 @@ flowchart LR
 2. **Make an account, with a password only you type.** Use your own email address. Nobody else types the password, sees it or keeps it. *You should see:* a box asking for a username.
 3. **Choose a login name of your own.** Not `TMadeAlex`: the note below says why. It's public and it lasts, so something you'd be happy to see under your stream works well. *You should see:* a puzzle, or a code sent to your email.
 4. **Enter the code,** and choose the **Free** plan if GitHub asks. *You should see:* a nearly empty page, with a little patterned picture at the top right.
-5. **Join.** Go back to the invitation and press its button once more. *You should see:* the `TMadeAlex` page, and its name under your profile.
+5. **Keep your email address private.** Six of this home's folders are public, and every change saved on GitHub carries the email address of whoever made it, for anyone to read. GitHub can put a stand-in address there instead. Press the little picture at the top right, then **Settings**, then **Emails**, and tick both **Keep my email addresses private** and **Block command line pushes that expose my email**. Do this before you change anything; it may already be ticked. *You should see:* both boxes ticked. Under the first, GitHub names the stand-in address, which ends in `users.noreply.github.com`.
+6. **Join.** Go back to the invitation and press its button once more. *You should see:* the `TMadeAlex` page, and its name under your profile.
 
 > [!NOTE]
 > **The name TMadeAlex is on the organisation's door.** GitHub keeps people's login names and organisation names in
 > one pool, so no two can be the same. Pick a different login for yourself. You still own the place: an owner is
 > whoever holds a key, whatever their login is called.
 
-That's all for one day. If the invitation has gone stale by the time you open it (GitHub lets one lapse after a week),
-nothing is lost: one message to Christopher and a fresh one is on its way.
+That's all for one day. If the invitation has gone stale by the time you open it (GitHub's link stops working after seven
+days), nothing is lost: one message to Christopher and a fresh one is on its way.
 
 When you have an hour, [SOP-COM-001, *New to GitHub: your first hour*](https://github.com/drasticstatic/my-template/blob/main/sop-template/repo/COM/SOP-COM-001-new-to-github-your-first-hour.md)
 goes on from here, one step at a time: two-factor sign-in, five words, and reading your room in a browser. Nothing in it
@@ -165,9 +167,10 @@ keeps this home's own copy.
 | <img src="profile/assets/icons/wrench.svg" width="16" height="16" alt=""> | Can I break it? | Reading can't break anything. A change waits for a person to accept it, and an accepted change can be taken back, like scrubbing a replay back to before it. |
 | <img src="profile/assets/icons/key-round.svg" width="16" height="16" alt=""> | Is it really mine? | You're an owner, so you see everything and decide who else can. The second owner is a spare key, not a landlord. |
 | <img src="profile/assets/icons/log-in.svg" width="16" height="16" alt=""> | Why isn't my login TMadeAlex? | That name is the organisation's, and GitHub won't give one name to both an organisation and a person. Your login is only how you sign in. The place is still yours. |
+| <img src="profile/assets/icons/eye.svg" width="16" height="16" alt=""> | Can people see my email address? | Not once the two boxes in step 5 are ticked: GitHub then signs your changes with a stand-in address. Your login name can be seen, and so can a change you make in a public folder. Your email address, your password and your sign-in codes cannot. |
 | <img src="profile/assets/icons/shapes.svg" width="16" height="16" alt=""> | Where did the words about me come from? | Your YouTube channel, your X and Instagram, TRADERMADE on Whop, and your interviews, each read on 2026-11-23 and linked beside what it says. Nothing came from your Discord or from private messages. |
 | <img src="profile/assets/icons/user-round.svg" width="16" height="16" alt=""> | Do I need to learn to code? | No. Most of it is pages you read. To ask for a change, send a message to Christopher. |
-| <img src="profile/assets/icons/history.svg" width="16" height="16" alt=""> | What if I never open it? | It waits. Nothing expires because you didn't look, and nobody will mind. |
+| <img src="profile/assets/icons/history.svg" width="16" height="16" alt=""> | What if I never open it? | Nothing is lost, and nobody will mind. The link in the invitation stops working after seven days, and that is all. The home waits, and a fresh invitation is one message to Christopher away. |
 | <img src="profile/assets/icons/users.svg" width="16" height="16" alt=""> | What if the person who set this up disappears? | That's why there are two owners. Everything is ordinary files you can download, and anyone you choose can read them. |
 | <img src="profile/assets/icons/shield-alert.svg" width="16" height="16" alt=""> | Someone is asking for my password or a code. | The answer is no, whoever they say they are. Tell Christopher. |
 
