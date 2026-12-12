@@ -29,7 +29,8 @@ When it suits, and not before:
 
 1. Open the invitation and press the button in it.
 2. Make an account (or sign in) with a password only you type. Nobody else ever sees it.
-3. **Join**, and the home is under your profile.
+3. Under **Settings**, **Emails**, tick the two boxes that keep your email address private, before you change anything.
+4. **Join**, and the home is under your profile.
 
 **One note on the name.** TMadeAlex is on the organisation's door. GitHub keeps people's login names and
 organisation names in one pool, so pick a different login for yourself. You still own the place.
@@ -42,10 +43,11 @@ An invitation lapses after a week. A lapsed one is simply sent again: one messag
 (the universal copy, in the public template it comes from) walks it step by step. In short:
 
 1. Your own account. **You type your own password**; nobody else ever sees it.
-2. Two-factor sign-in on: a second step when you sign in, so a password alone is never enough: the same idea as a code
+2. **Keep your email address private, before you change anything.** Picture (top right), **Settings**, **Emails**: tick both **Keep my email addresses private** and **Block command line pushes that expose my email**. Part of this home is public, and every change carries the email address of whoever made it.
+3. Two-factor sign-in on: a second step when you sign in, so a password alone is never enough: the same idea as a code
    sent to your phone when you log in somewhere. Keep the recovery codes with important papers.
-3. Accept the invitation (the email, or the bell icon on GitHub).
-4. Open the reading room, [`TMadeAlex/reading-room`](https://github.com/TMadeAlex/reading-room), while signed in.
+4. Accept the invitation (the email, or the bell icon on GitHub).
+5. Open the reading room, [`TMadeAlex/reading-room`](https://github.com/TMadeAlex/reading-room), while signed in.
 
 ## What is private, what is public
 
