@@ -1,6 +1,7 @@
 <p align="center">
   <img alt="TMade Alex on GitHub: a photographer's contact sheet in TRADERMADE's cyan on a dark teal ground, twelve frames exposed one by one with a few drawn candles in each, and a grease-pencil ring round the last. Futures trader, live streamer and host of TMade. Fashion photographer." src="https://raw.githubusercontent.com/TMadeAlex/.github/main/profile/assets/banner.svg" width="100%">
 </p>
+<p align="center"><sub><a href="https://tmadealex.github.io/replay/">Play it again</a> · it also plays again by itself every three minutes</sub></p>
 
 <p align="center">
   <a href="https://www.youtube.com/@TMadeAlex"><img alt="Watch live on YouTube: @TMadeAlex" src="https://img.shields.io/badge/watch_live-YouTube_@TMadeAlex-34d4d8?style=flat-square"></a>
@@ -118,4 +119,4 @@ contents are not.
 <p align="center">
   <img alt="The first banner of TMade Alex on GitHub, kept: twelve small stars arrive one by one and join into a single constellation, one star for each repository." src="https://raw.githubusercontent.com/TMadeAlex/.github/main/profile/assets/banner-constellation.svg" width="100%">
 </p>
-<p align="center"><sub>The first banner, kept. One star for each repository.</sub></p>
+<p align="center"><sub>The first banner, kept. One star for each repository. <a href="https://tmadealex.github.io/replay/">Play it again</a> · it also plays again by itself every three minutes</sub></p>
