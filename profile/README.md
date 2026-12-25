@@ -4,8 +4,11 @@
 <p align="center"><sub><a href="https://tmadealex.github.io/replay/">Play it again</a> · it also plays again by itself every three minutes</sub></p>
 
 <p align="center">
+  <a href="https://tmadealex.github.io/"><img alt="TMade Alex's site: tmadealex.github.io" src="https://img.shields.io/badge/the_site-tmadealex.github.io-34d4d8?style=flat-square"></a>
   <a href="https://www.youtube.com/@TMadeAlex"><img alt="Watch live on YouTube: @TMadeAlex" src="https://img.shields.io/badge/watch_live-YouTube_@TMadeAlex-34d4d8?style=flat-square"></a>
   <a href="https://whop.com/tradermade"><img alt="The community: TRADERMADE on Whop" src="https://img.shields.io/badge/community-TRADERMADE_on_Whop-0c1719?style=flat-square"></a>
+  <a href="https://tmadealex.github.io/changelog-astro-public/"><img alt="TMade Alex AstroLog: changelog and library" src="https://img.shields.io/badge/AstroLog-changelog_%26_library-249094?style=flat-square"></a>
+  <a href="https://tmadealex.github.io/reading-room-public/"><img alt="Reading room, for visitors" src="https://img.shields.io/badge/reading_room-for_visitors-0c1719?style=flat-square"></a>
   <img alt="Set up as a gift on 2026-11-23" src="https://img.shields.io/badge/set_up_as_a_gift-2026--11--23-249094?style=flat-square">
   <img alt="Alex decides what stays" src="https://img.shields.io/badge/Alex-decides_what_stays-64748b?style=flat-square">
 </p>
