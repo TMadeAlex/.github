@@ -1,6 +1,7 @@
 <p align="center">
   <img alt="TMade Alex on GitHub: a photographer's contact sheet in TRADERMADE's cyan on a dark teal ground, twelve frames exposed one by one with a few drawn candles in each, and a grease-pencil ring round the last. Futures trader, live streamer and host of TMade. Fashion photographer." src="https://raw.githubusercontent.com/TMadeAlex/.github/main/profile/assets/banner.svg" width="100%">
 </p>
+<p align="center"><strong>Unofficial: this home was set up by a friend in TMade Alex's community, not by TMade Alex.</strong> TMade Alex's own pages are the real ones: <a href="https://www.youtube.com/@TMadeAlex">YouTube @TMadeAlex</a> and, for the photography, <a href="https://www.alexandersaladrigas.com/">alexandersaladrigas.com</a>. One word from TMade Alex hands this home over or takes it down.</p>
 <p align="center"><sub><a href="https://tmadealex.github.io/replay/">Play it again</a> · it also plays again by itself every three minutes</sub></p>
 
 <p align="center">
