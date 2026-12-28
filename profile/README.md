@@ -15,7 +15,7 @@
 </p>
 
 > [!NOTE]
-> **A gift from his community.** A member of TMade Alex's community set this home up for Alex as a gift. Alex decides what stays, what changes and what goes.
+> **A gift from his community, and unofficial.** A member of TMade Alex's community set this home up for Alex as a gift; Alex did not make it. Alex decides what stays, what changes and what goes.
 > Nothing here speaks for him: every line about him below is quoted from his own public pages, with where and when it
 > was read.
 
@@ -118,7 +118,7 @@ contents are not.
 
 ---
 
-<p align="center"><sub>Set up by a member of TRADERMADE, as a gift. Every quotation on this page was read on 2026-11-23 on the page it links to. TRADERMADE here always means TMade Alex's community on Whop. TMade Alex is welcome to reshape this space at any time. Icons: Lucide (ISC).</sub></p>
+<p align="center"><sub>Unofficial: set up as a gift by a member of TRADERMADE, not by TMade Alex. Every quotation on this page was read on 2026-11-23 on the page it links to. TRADERMADE here always means TMade Alex's community on Whop. TMade Alex is welcome to reshape this space at any time. Icons: Lucide (ISC).</sub></p>
 
 <p align="center">
   <img alt="The first banner of TMade Alex on GitHub, kept: twelve small stars arrive one by one and join into a single constellation, one star for each repository." src="https://raw.githubusercontent.com/TMadeAlex/.github/main/profile/assets/banner-constellation.svg" width="100%">
