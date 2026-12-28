@@ -9,13 +9,14 @@
 *Read this one first. It takes five minutes, about as long as a pre-market check, and it asks you for nothing.*
 
 ![Walkthrough](https://img.shields.io/badge/Walkthrough-opening_your_gift-34d4d8?style=flat-square)
-![Changed](https://img.shields.io/badge/Changed-2026--11--23-249094?style=flat-square)
+![Changed](https://img.shields.io/badge/Changed-2026--12--28-249094?style=flat-square)
 ![For](https://img.shields.io/badge/For-TMade_Alex-64748b?style=flat-square)
 
 </div>
 
 > **From a member of your community.** Christopher W ([@drasticstatic](https://github.com/drasticstatic)) is a member of
-> your community, TRADERMADE. He set this place up for you as a gift. You decide what stays, what changes and
+> your community, TRADERMADE. He set this place up for you as a gift, before you asked: it is unofficial, you did not make it, and your own pages are
+> the real ones. You decide what stays, what changes and
 > what goes, and "take it down" is a complete answer too.
 
 ## <img src="profile/assets/icons/compass.svg" width="24" height="24" alt=""> TL;DR
@@ -92,7 +93,7 @@ Said plainly, because it matters before anything else does. Some of this home is
 
 - Every line about you is quoted from your own public pages, with where and when it was read. Nothing is guessed, rounded
   up or promised, and your own risk disclaimer sits beside your figures.
-- Every page says it was set up as a gift by a member of your community, and that you decide what stays.
+- Every page says it is unofficial, set up by a friend in your community and not by you, and that one word hands it over or takes it down.
 - No cookies, no forms, no tracking, no email address, nothing for sale. The Support button only points to your own
   pages, and its crypto part stays empty until you add an address yourself.
 - Nothing of yours is copied in: your photographs show from your own site, and your TRADERMADE art waits, unpublished,
