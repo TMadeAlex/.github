@@ -57,7 +57,7 @@ style: |
 
 ## TMade Alex's home on GitHub: seven short stops, for the day they are wanted
 
-<span class="small">Set up as a gift by Christopher W (@drasticstatic), a member of TMade Alex's community. Alex decides what stays. Every slide points at a real page; the deck only shows the order to open them in. Nothing here asks you to type a command.</span>
+<span class="small">Unofficial: set up as a gift by Christopher W (@drasticstatic), a member of TMade Alex's community, and still finding its fit. Alex decides what stays. Every slide points at a real page; the deck only shows the order to open them in. Nothing here asks you to type a command.</span>
 
 <div class="rail"><span class="s1"></span><span class="s2"></span><span class="s3"></span><span class="s4"></span></div>
 

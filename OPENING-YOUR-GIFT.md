@@ -16,7 +16,7 @@
 
 > **From a member of your community.** Christopher W ([@drasticstatic](https://github.com/drasticstatic)) is a member of
 > your community, TRADERMADE. He set this place up for you as a gift, before you asked: it is unofficial, you did not make it, and your own pages are
-> the real ones. You decide what stays, what changes and
+> the real ones. It is still finding its fit with what you are doing, and becomes yours only if you take the keys. You decide what stays, what changes and
 > what goes, and "take it down" is a complete answer too.
 
 ## <img src="profile/assets/icons/compass.svg" width="24" height="24" alt=""> TL;DR
