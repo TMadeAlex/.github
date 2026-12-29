@@ -9,7 +9,7 @@
 *Read this one first. It takes five minutes, about as long as a pre-market check, and it asks you for nothing.*
 
 ![Walkthrough](https://img.shields.io/badge/Walkthrough-opening_your_gift-34d4d8?style=flat-square)
-![Changed](https://img.shields.io/badge/Changed-2026--12--28-249094?style=flat-square)
+![Changed](https://img.shields.io/badge/Changed-2026--12--29-249094?style=flat-square)
 ![For](https://img.shields.io/badge/For-TMade_Alex-64748b?style=flat-square)
 
 </div>
