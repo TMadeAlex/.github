@@ -56,7 +56,7 @@ style: |
 
 ## For TMade Alex: what this GitHub thing is, in plain words
 
-<span class="small">From Christopher W (@drasticstatic), a member of your community, TRADERMADE. You decide what stays. Five minutes, about as long as a pre-market check, and it asks you for nothing. The same words, as a page you can read any time: OPENING-YOUR-GIFT.md in this home on GitHub.</span>
+<span class="small">Unofficial. From Christopher W (@drasticstatic), a member of your community, TRADERMADE. It is still finding its fit with what you are doing, and becomes yours only if you take the keys. Five minutes, about as long as a pre-market check, and it asks you for nothing. The same words, as a page you can read any time: OPENING-YOUR-GIFT.md in this home on GitHub.</span>
 
 <div class="rail"><span class="s1"></span><span class="s2"></span><span class="s3"></span><span class="s4"></span></div>
 

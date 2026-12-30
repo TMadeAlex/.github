@@ -1,7 +1,7 @@
 <p align="center">
   <img alt="TMade Alex on GitHub: a photographer's contact sheet in TRADERMADE's cyan on a dark teal ground, twelve frames exposed one by one with a few drawn candles in each, and a grease-pencil ring round the last. Futures trader, live streamer and host of TMade. Fashion photographer." src="https://raw.githubusercontent.com/TMadeAlex/.github/main/profile/assets/banner.svg" width="100%">
 </p>
-<p align="center"><strong>Unofficial: this home was set up by a friend in TMade Alex's community, not by TMade Alex.</strong> TMade Alex's own pages are the real ones: <a href="https://www.youtube.com/@TMadeAlex">YouTube @TMadeAlex</a> and, for the photography, <a href="https://www.alexandersaladrigas.com/">alexandersaladrigas.com</a>. One word from TMade Alex hands this home over or takes it down.</p>
+<p align="center"><strong>Unofficial: this home was set up by a friend in TMade Alex's community, not by TMade Alex.</strong> TMade Alex's own pages are the real ones: <a href="https://www.youtube.com/@TMadeAlex">YouTube @TMadeAlex</a> and, for the photography, <a href="https://www.alexandersaladrigas.com/">alexandersaladrigas.com</a>. This home is still finding its fit with what TMade Alex is doing, and becomes TMade Alex's only if TMade Alex takes the keys. One word from TMade Alex hands it over or takes it down.</p>
 <p align="center"><sub><a href="https://tmadealex.github.io/replay/">Play it again</a> · it also plays again by itself every three minutes</sub></p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 </p>
 
 > [!NOTE]
-> **A gift from his community, and unofficial.** A member of TMade Alex's community set this home up for Alex as a gift; Alex did not make it. Alex decides what stays, what changes and what goes.
+> **A gift from his community, and unofficial.** A member of TMade Alex's community set this home up for Alex as a gift; Alex did not make it. It is still finding its fit with what TMade Alex is doing, and becomes TMade Alex's only if TMade Alex takes the keys. Alex decides what stays, what changes and what goes.
 > Nothing here speaks for him: every line about him below is quoted from his own public pages, with where and when it
 > was read.
 
@@ -118,7 +118,7 @@ contents are not.
 
 ---
 
-<p align="center"><sub>Unofficial: set up as a gift by a member of TRADERMADE, not by TMade Alex. Every quotation on this page was read on 2026-11-23 on the page it links to. TRADERMADE here always means TMade Alex's community on Whop. TMade Alex is welcome to reshape this space at any time. Icons: Lucide (ISC).</sub></p>
+<p align="center"><sub>Unofficial: set up as a gift by a member of TRADERMADE, not by TMade Alex, and still finding its fit. Every quotation on this page was read on 2026-11-23 on the page it links to. TRADERMADE here always means TMade Alex's community on Whop. TMade Alex is welcome to reshape this space at any time. Icons: Lucide (ISC).</sub></p>
 
 <p align="center">
   <img alt="The first banner of TMade Alex on GitHub, kept: twelve small stars arrive one by one and join into a single constellation, one star for each repository." src="https://raw.githubusercontent.com/TMadeAlex/.github/main/profile/assets/banner-constellation.svg" width="100%">
